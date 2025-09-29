@@ -1,0 +1,16 @@
+{
+  "title": "Сети",
+  "shortDescription": "",
+  "metaDescription": "Сети",
+  "sectionTitle": "Сети",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

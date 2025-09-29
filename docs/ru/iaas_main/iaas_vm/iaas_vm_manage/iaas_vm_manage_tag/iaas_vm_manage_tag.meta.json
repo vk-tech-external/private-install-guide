@@ -1,0 +1,16 @@
+{
+  "title": "Управление тегами ВМ",
+  "shortDescription": "",
+  "metaDescription": "Управление тегами ВМ",
+  "sectionTitle": "Управление тегами ВМ",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

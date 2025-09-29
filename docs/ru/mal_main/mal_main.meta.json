@@ -1,0 +1,14 @@
+{
+  "title": "Мониторинг и логирование",
+  "shortDescription": "",
+  "metaDescription": "Мониторинг и логирование",
+  "sectionTitle": "Мониторинг и логирование",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

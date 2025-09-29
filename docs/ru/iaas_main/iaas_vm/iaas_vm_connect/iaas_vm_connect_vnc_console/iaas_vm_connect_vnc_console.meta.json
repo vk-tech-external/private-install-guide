@@ -1,0 +1,16 @@
+{
+  "title": "VNC-консоль",
+  "shortDescription": "",
+  "metaDescription": "VNC-консоль",
+  "sectionTitle": "VNC-консоль",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

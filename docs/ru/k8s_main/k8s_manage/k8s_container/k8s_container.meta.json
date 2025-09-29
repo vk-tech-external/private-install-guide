@@ -1,0 +1,14 @@
+{
+  "title": "Типовые операции с контейнерами",
+  "shortDescription": "",
+  "metaDescription": "Типовые операции с контейнерами",
+  "sectionTitle": "Типовые операции с контейнерами",
+  "weight": 14,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

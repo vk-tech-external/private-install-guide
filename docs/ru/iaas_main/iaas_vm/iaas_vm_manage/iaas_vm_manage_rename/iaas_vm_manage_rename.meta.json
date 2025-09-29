@@ -1,0 +1,16 @@
+{
+  "title": "Изменение отображаемого имени ВМ",
+  "shortDescription": "",
+  "metaDescription": "Изменение отображаемого имени ВМ",
+  "sectionTitle": "Изменение отображаемого имени ВМ",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

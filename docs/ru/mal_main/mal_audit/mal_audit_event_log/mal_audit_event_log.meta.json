@@ -1,0 +1,14 @@
+{
+  "title": "Просмотр журнала событий аудита",
+  "shortDescription": "",
+  "metaDescription": "Просмотр журнала событий аудита",
+  "sectionTitle": "Просмотр журнала событий аудита",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

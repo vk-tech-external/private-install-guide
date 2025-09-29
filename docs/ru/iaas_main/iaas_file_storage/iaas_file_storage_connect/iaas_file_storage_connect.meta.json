@@ -1,0 +1,14 @@
+{
+  "title": "Подключение файлового хранилища к ВМ на базе Linux",
+  "shortDescription": "",
+  "metaDescription": "Подключение файлового хранилища к ВМ на базе Linux",
+  "sectionTitle": "Подключение файлового хранилища к ВМ на базе Linux",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

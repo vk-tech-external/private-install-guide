@@ -1,0 +1,14 @@
+{
+  "title": "Просмотр каталога Marketplace",
+  "shortDescription": "",
+  "metaDescription": "Просмотр каталога Marketplace",
+  "sectionTitle": "Просмотр каталога Marketplace",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

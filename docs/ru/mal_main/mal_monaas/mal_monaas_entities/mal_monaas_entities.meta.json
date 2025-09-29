@@ -1,0 +1,14 @@
+{
+  "title": "Мониторинг объектов виртуализации {var(sys2)}",
+  "shortDescription": "",
+  "metaDescription": "Мониторинг объектов виртуализации {var(sys2)}",
+  "sectionTitle": "Мониторинг объектов виртуализации {var(sys2)}",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Типы и статусы инстансов",
+  "shortDescription": "",
+  "metaDescription": "Типы и статусы инстансов",
+  "sectionTitle": "Типы и статусы инстансов",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

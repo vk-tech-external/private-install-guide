@@ -1,0 +1,14 @@
+{
+  "title": "Удаление кластера и группы узлов",
+  "shortDescription": "",
+  "metaDescription": "Удаление кластера и группы узлов",
+  "sectionTitle": "Удаление кластера и группы узлов",
+  "weight": 10,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

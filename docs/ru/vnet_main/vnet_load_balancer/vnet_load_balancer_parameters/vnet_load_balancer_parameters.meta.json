@@ -1,0 +1,14 @@
+{
+  "title": "Параметры балансировщика",
+  "shortDescription": "",
+  "metaDescription": "Параметры балансировщика",
+  "sectionTitle": "Параметры балансировщика",
+  "uuid": "",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

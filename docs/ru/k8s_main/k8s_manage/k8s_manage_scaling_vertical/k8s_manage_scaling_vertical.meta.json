@@ -1,0 +1,14 @@
+{
+  "title": "Вертикальное масштабирование",
+  "shortDescription": "",
+  "metaDescription": "Вертикальное масштабирование",
+  "sectionTitle": "Вертикальное масштабирование",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

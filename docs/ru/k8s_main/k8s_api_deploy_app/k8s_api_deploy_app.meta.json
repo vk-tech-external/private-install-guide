@@ -1,0 +1,14 @@
+{
+  "title": "Развертывание приложений",
+  "shortDescription": "",
+  "metaDescription": "Развертывание приложений",
+  "sectionTitle": "Развертывание приложений",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

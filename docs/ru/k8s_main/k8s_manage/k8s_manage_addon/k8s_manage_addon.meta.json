@@ -1,0 +1,14 @@
+{
+  "title": "Управление аддонами",
+  "shortDescription": "",
+  "metaDescription": "Управление аддонами",
+  "sectionTitle": "Управление аддонами",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

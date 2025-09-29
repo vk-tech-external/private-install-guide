@@ -1,0 +1,14 @@
+{
+  "title": "Управление инцидентами",
+  "shortDescription": "",
+  "metaDescription": "Управление инцидентами",
+  "sectionTitle": "Управление инцидентами",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

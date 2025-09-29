@@ -1,0 +1,16 @@
+{
+  "title": "Создание ВМ",
+  "shortDescription": "",
+  "metaDescription": "Создание ВМ",
+  "sectionTitle": "Создание ВМ",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

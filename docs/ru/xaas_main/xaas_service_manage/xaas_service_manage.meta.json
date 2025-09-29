@@ -1,0 +1,14 @@
+{
+  "title": "Управление инстансом сервиса",
+  "shortDescription": "",
+  "metaDescription": "Управление инстансом сервиса",
+  "sectionTitle": "Управление инстансом сервиса",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

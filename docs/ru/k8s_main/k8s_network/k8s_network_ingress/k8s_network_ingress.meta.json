@@ -1,0 +1,14 @@
+{
+  "title": "Ingress Controller",
+  "shortDescription": "",
+  "metaDescription": "Ingress Controller",
+  "sectionTitle": "Ingress Controller",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

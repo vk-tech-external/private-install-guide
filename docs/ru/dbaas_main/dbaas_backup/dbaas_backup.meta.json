@@ -1,0 +1,14 @@
+{
+  "title": "Резервное копирование",
+  "shortDescription": "",
+  "metaDescription": "Резервное копирование",
+  "sectionTitle": "Резервное копирование",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

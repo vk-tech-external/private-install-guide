@@ -1,0 +1,16 @@
+{
+  "title": "Подключение и отключение диска",
+  "shortDescription": "",
+  "metaDescription": "Подключение и отключение диска",
+  "sectionTitle": "Подключение и отключение диска",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

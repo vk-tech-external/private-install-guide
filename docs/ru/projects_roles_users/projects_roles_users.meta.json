@@ -1,0 +1,16 @@
+{
+  "title": "Проекты, пользователи и роли",
+  "shortDescription": "",
+  "metaDescription": "Проекты, пользователи и роли",
+  "sectionTitle": "Проекты, пользователи и роли",
+  "uuid": "",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  }
+}

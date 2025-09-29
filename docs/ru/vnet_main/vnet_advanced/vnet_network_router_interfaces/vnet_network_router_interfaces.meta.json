@@ -1,0 +1,14 @@
+{
+  "title": "Управление интерфейсами",
+  "shortDescription": "",
+  "metaDescription": "Управление интерфейсами",
+  "sectionTitle": "Управление интерфейсами",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Запуск, перезапуск и остановка ВМ",
+  "shortDescription": "",
+  "metaDescription": "Запуск, перезапуск и остановка ВМ",
+  "sectionTitle": "Запуск, перезапуск и остановка ВМ",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

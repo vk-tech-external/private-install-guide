@@ -1,0 +1,14 @@
+{
+  "title": "Типы и статусы",
+  "shortDescription": "",
+  "metaDescription": "Типы и статусы кластеров",
+  "sectionTitle": "Типы и статусы кластеров",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

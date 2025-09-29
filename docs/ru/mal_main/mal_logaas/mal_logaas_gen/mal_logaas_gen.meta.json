@@ -1,0 +1,14 @@
+{
+  "title": "Генерация учетных данных",
+  "shortDescription": "",
+  "metaDescription": "Генерация учетных данных",
+  "sectionTitle": "Генерация учетных данных",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

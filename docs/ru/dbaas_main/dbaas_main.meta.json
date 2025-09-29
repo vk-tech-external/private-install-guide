@@ -1,0 +1,14 @@
+{
+  "title": "Базы данных",
+  "shortDescription": "",
+  "metaDescription": "Базы данных",
+  "sectionTitle": "Базы данных",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

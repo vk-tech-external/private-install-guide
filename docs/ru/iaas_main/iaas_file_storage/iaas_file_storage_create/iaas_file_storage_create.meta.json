@@ -1,0 +1,14 @@
+{
+  "title": "Создание файлового хранилища",
+  "shortDescription": "",
+  "metaDescription": "Создание файлового хранилища",
+  "sectionTitle": "Создание файлового хранилища",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Резервное копирование с помощью Velero",
+  "shortDescription": "",
+  "metaDescription": "Резервное копирование с помощью Velero",
+  "sectionTitle": "Резервное копирование с помощью Velero",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

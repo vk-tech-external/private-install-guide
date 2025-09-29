@@ -1,0 +1,14 @@
+{
+  "title": "CLI-команды {var(sys2_go)}",
+  "shortDescription": "",
+  "metaDescription": "CLI-команды {var(sys2_go)}",
+  "sectionTitle": "CLI-команды {var(sys2_go)}",
+  "weight": 4,
+  "build": {
+    "for": [
+      "cer",
+      "go"
+    ]
+  },
+  "uuid": ""
+}

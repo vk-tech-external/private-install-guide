@@ -1,0 +1,14 @@
+{
+  "title": "Миграция ВМ Hyper-V на {var(sys4)}",
+  "shortDescription": "",
+  "metaDescription": "Миграция ВМ Hyper-V на {var(sys4)}",
+  "sectionTitle": "Миграция ВМ Hyper-V на {var(sys4)}",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

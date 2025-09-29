@@ -1,0 +1,14 @@
+{
+  "title": "Контейнеры",
+  "shortDescription": "",
+  "metaDescription": "Контейнеры",
+  "sectionTitle": "Контейнеры",
+  "weight": 7,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

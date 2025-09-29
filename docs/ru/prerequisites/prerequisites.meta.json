@@ -1,0 +1,16 @@
+{
+  "title": "Подготовка к работе",
+  "shortDescription": "",
+  "metaDescription": "Подготовка к работе",
+  "sectionTitle": "Подготовка к работе",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

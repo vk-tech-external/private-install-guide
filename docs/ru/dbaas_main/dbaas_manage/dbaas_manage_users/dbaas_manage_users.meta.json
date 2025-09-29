@@ -1,0 +1,14 @@
+{
+  "title": "Управление пользователями",
+  "shortDescription": "",
+  "metaDescription": "Управление пользователями",
+  "sectionTitle": "Управление пользователями",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

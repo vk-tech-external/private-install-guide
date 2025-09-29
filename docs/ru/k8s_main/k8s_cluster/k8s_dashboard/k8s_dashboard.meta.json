@@ -1,0 +1,14 @@
+{
+  "title": "Подключение к Kubernetes Dashboard",
+  "shortDescription": "",
+  "metaDescription": "Подключение к Kubernetes Dashboard",
+  "sectionTitle": "Подключение к Kubernetes Dashboard",
+  "uuid": "",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Добавление группы узлов",
+  "shortDescription": "",
+  "metaDescription": "Добавление группы узлов",
+  "sectionTitle": "Добавление группы узлов",
+  "weight": 9,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

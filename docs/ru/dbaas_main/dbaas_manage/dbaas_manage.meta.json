@@ -1,0 +1,14 @@
+{
+  "title": "Управление инстансами БД",
+  "shortDescription": "",
+  "metaDescription": "Управление инстансами БД",
+  "sectionTitle": "Управление инстансами БД",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

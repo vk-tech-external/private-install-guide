@@ -1,0 +1,16 @@
+{
+  "title": "Просмотр списка ВМ",
+  "shortDescription": "",
+  "metaDescription": "Просмотр списка ВМ",
+  "sectionTitle": "Просмотр списка ВМ",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

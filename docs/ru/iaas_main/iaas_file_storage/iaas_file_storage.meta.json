@@ -1,0 +1,14 @@
+{
+  "title": "Файловое хранилище",
+  "shortDescription": "",
+  "metaDescription": "Файловое хранилище",
+  "sectionTitle": "Файловое хранилище",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

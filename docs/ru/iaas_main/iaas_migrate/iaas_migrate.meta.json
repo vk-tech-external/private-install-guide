@@ -1,0 +1,14 @@
+{
+  "title": "Миграция",
+  "shortDescription": "",
+  "metaDescription": "Миграция",
+  "sectionTitle": "Миграция",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

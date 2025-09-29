@@ -1,0 +1,15 @@
+export const tableOfContents = [
+    '/ru/intro_about',
+    '/ru/prerequisites',
+    '/ru/projects_roles_users',
+    '/ru/iaas_main',
+    '/ru/iaas_main/*',
+    '/ru/vnet_main',
+    '/ru/vnet_main/*',
+    '/ru/billing_main',
+    '/ru/billing_main/*',
+    '/ru/glossary',
+    '/ru/reference_cli_commands_cert',
+    '/ru/reference_faq',
+    '/ru/reference_faq/*',
+];

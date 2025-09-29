@@ -1,0 +1,14 @@
+{
+  "title": "Мониторинг БД",
+  "shortDescription": "",
+  "metaDescription": "Мониторинг БД",
+  "sectionTitle": "Мониторинг БД",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

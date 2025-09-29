@@ -1,0 +1,14 @@
+{
+  "title": "Типы и конфигурации",
+  "shortDescription": "",
+  "metaDescription": "Типы и конфигурации баз данных",
+  "sectionTitle": "Типы и конфигурации баз данных",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

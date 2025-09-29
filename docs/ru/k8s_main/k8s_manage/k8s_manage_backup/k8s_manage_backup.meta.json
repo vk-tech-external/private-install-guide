@@ -1,0 +1,14 @@
+{
+  "title": "Резервное копирование кластера Kubernetes",
+  "shortDescription": "",
+  "metaDescription": "Резервное копирование кластера Kubernetes",
+  "sectionTitle": "Резервное копирование кластера Kubernetes",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Создание сетей, подсетей и портов",
+  "shortDescription": "",
+  "metaDescription": "Создание сетей, подсетей и портов",
+  "sectionTitle": "Создание сетей, подсетей и портов",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

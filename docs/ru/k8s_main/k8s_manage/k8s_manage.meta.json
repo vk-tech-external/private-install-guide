@@ -1,0 +1,14 @@
+{
+  "title": "Управление кластером",
+  "shortDescription": "",
+  "metaDescription": "Управление кластером",
+  "sectionTitle": "Управление кластером",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

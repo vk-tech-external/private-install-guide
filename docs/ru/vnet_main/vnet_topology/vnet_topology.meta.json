@@ -1,0 +1,16 @@
+{
+  "title": "Топология виртуальных сетей",
+  "shortDescription": "",
+  "metaDescription": "Топология виртуальных сетей",
+  "sectionTitle": "Топология виртуальных сетей",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Настройки Firewall",
+  "shortDescription": "",
+  "metaDescription": "Настройки Firewall",
+  "sectionTitle": "Настройки Firewall",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

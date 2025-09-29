@@ -1,0 +1,16 @@
+{
+  "title": "Управление снимками диска",
+  "shortDescription": "",
+  "metaDescription": "Управление снимками диска",
+  "sectionTitle": "Управление снимками диска",
+  "weight": 10,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Типы и статусы дисков",
+  "shortDescription": "",
+  "metaDescription": "Типы и статусы дисков",
+  "sectionTitle": "Типы и статусы дисков",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

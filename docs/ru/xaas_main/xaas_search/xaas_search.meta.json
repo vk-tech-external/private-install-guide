@@ -1,0 +1,14 @@
+{
+  "title": "Поиск сервиса в Marketplace",
+  "shortDescription": "",
+  "metaDescription": "Поиск сервиса в Marketplace",
+  "sectionTitle": "Поиск сервиса в Marketplace",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

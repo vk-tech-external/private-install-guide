@@ -1,0 +1,14 @@
+{
+  "title": "Подключение сервиса",
+  "shortDescription": "",
+  "metaDescription": "Подключение сервиса",
+  "sectionTitle": "Подключение сервиса",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Управление метаданными ВМ",
+  "shortDescription": "",
+  "metaDescription": "Управление метаданными ВМ",
+  "sectionTitle": "Управление метаданными ВМ",
+  "weight": 13,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

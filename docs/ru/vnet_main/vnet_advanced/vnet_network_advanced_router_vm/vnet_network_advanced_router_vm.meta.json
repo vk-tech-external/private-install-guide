@@ -1,0 +1,14 @@
+{
+  "title": "Настройка сетевой связанности между ВМ с сетями SDN Neutron и Sprut",
+  "shortDescription": "",
+  "metaDescription": "Настройка сетевой связанности между ВМ с сетями SDN Neutron и Sprut",
+  "sectionTitle": "Настройка сетевой связанности между ВМ с сетями SDN Neutron и Sprut",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

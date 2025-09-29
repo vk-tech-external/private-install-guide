@@ -1,0 +1,16 @@
+{
+  "title": "Управление плавающими IP-адресами",
+  "shortDescription": "",
+  "metaDescription": "Управление плавающими IP-адресами",
+  "sectionTitle": "Управление плавающими IP-адресами",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

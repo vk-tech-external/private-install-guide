@@ -1,0 +1,14 @@
+{
+  "title": "Управление сетями",
+  "shortDescription": "",
+  "metaDescription": "Управление сетями",
+  "sectionTitle": "Управление сетями",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

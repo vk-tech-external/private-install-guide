@@ -1,0 +1,14 @@
+{
+  "title": "Удаление инстанса БД",
+  "shortDescription": "",
+  "metaDescription": "Удаление инстанса БД",
+  "sectionTitle": "Удаление инстанса БД",
+  "weight": 15,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

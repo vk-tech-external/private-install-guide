@@ -1,0 +1,14 @@
+{
+  "title": "Создание кластера Kubernetes",
+  "shortDescription": "",
+  "metaDescription": "Создание кластера Kubernetes",
+  "sectionTitle": "Создание кластера Kubernetes",
+  "uuid": "",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Журнал серийной консоли ВМ",
+  "shortDescription": "",
+  "metaDescription": "Журнал серийной консоли ВМ",
+  "sectionTitle": "Журнал серийной консоли ВМ",
+  "weight": 12,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

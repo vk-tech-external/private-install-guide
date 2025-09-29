@@ -1,0 +1,16 @@
+{
+  "title": "Включение множественных очередей (Multiqueue)",
+  "shortDescription": "",
+  "metaDescription": "Включение множественных очередей (Multiqueue)",
+  "sectionTitle": "Включение множественных очередей (Multiqueue)",
+  "weight": 14,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

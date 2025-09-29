@@ -1,0 +1,14 @@
+{
+  "title": "Просмотр журнала событий",
+  "shortDescription": "",
+  "metaDescription": "Просмотр журнала событий",
+  "sectionTitle": "Просмотр журнала событий",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

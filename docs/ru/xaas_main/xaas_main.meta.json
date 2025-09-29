@@ -1,0 +1,14 @@
+{
+  "title": "Магазин приложений Marketplace",
+  "shortDescription": "",
+  "metaDescription": "Магазин приложений Marketplace",
+  "sectionTitle": "Магазин приложений Marketplace",
+  "weight": 9,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

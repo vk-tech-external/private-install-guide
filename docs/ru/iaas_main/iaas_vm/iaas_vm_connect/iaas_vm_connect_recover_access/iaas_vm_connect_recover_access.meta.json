@@ -1,0 +1,16 @@
+{
+  "title": "Восстановление доступа к ВМ",
+  "shortDescription": "",
+  "metaDescription": "Восстановление доступа к ВМ",
+  "sectionTitle": "Восстановление доступа к ВМ",
+  "weight": 3,
+  "uuid": "",
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Подключение к кластеру через kubectl",
+  "shortDescription": "",
+  "metaDescription": "Подключение к кластеру через kubectl",
+  "sectionTitle": "Подключение к кластеру через kubectl",
+  "uuid": "",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Подключение к БД из приложений",
+  "shortDescription": "",
+  "metaDescription": "Подключение к БД из приложений",
+  "sectionTitle": "Подключение к БД из приложений",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

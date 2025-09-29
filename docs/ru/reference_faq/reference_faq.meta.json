@@ -1,0 +1,16 @@
+{
+  "title": "Частые вопросы",
+  "shortDescription": "",
+  "metaDescription": "Частые вопросы",
+  "sectionTitle": "Частые вопросы",
+  "weight": 12,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Аудит",
+  "shortDescription": "",
+  "metaDescription": "Аудит",
+  "sectionTitle": "Аудит",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

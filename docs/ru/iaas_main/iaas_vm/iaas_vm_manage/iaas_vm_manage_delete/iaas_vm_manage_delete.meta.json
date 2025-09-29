@@ -1,0 +1,16 @@
+{
+  "title": "Удаление ВМ",
+  "shortDescription": "",
+  "metaDescription": "Удаление ВМ",
+  "sectionTitle": "Удаление ВМ",
+  "weight": 10,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

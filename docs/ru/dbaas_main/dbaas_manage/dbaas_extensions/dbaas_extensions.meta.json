@@ -1,0 +1,14 @@
+{
+  "title": "Расширения БД",
+  "shortDescription": "",
+  "metaDescription": "Расширения БД",
+  "sectionTitle": "Расширения БД",
+  "weight": 7,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Удаление диска",
+  "shortDescription": "",
+  "metaDescription": "Удаление диска",
+  "sectionTitle": "Удаление диска",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

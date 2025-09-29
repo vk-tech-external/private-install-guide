@@ -1,0 +1,16 @@
+{
+  "title": "Биллинг",
+  "shortDescription": "",
+  "metaDescription": "Биллинг",
+  "sectionTitle": "Биллинг",
+  "uuid": "",
+  "weight": 10,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  }
+}

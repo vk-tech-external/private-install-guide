@@ -1,0 +1,16 @@
+{
+  "title": "Виртуальные сети",
+  "shortDescription": "",
+  "metaDescription": "Виртуальные сети",
+  "sectionTitle": "Виртуальные сети",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Введение",
+  "shortDescription": "",
+  "metaDescription": "Введение",
+  "sectionTitle": "Введение",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

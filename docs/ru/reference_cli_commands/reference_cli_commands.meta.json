@@ -1,0 +1,14 @@
+{
+  "title": "CLI-команды {var(sys2)}",
+  "shortDescription": "",
+  "metaDescription": "CLI-команды {var(sys2)}",
+  "sectionTitle": "CLI-команды {var(sys2)}",
+  "weight": 11,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

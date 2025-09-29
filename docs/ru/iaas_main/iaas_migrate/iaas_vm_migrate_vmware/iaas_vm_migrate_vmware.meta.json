@@ -1,0 +1,14 @@
+{
+  "title": "Миграция ВМ VMware на {var(sys4)}",
+  "shortDescription": "",
+  "metaDescription": "Миграция ВМ VMware на {var(sys4)}",
+  "sectionTitle": "Миграция ВМ VMware на {var(sys4)}",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

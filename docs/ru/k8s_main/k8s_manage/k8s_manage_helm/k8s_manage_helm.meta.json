@@ -1,0 +1,14 @@
+{
+  "title": "Подключение Helm",
+  "shortDescription": "",
+  "metaDescription": "Подключение Helm",
+  "sectionTitle": "Подключение Helm",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

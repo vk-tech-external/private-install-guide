@@ -1,0 +1,14 @@
+{
+  "title": "Создание балансировщика",
+  "shortDescription": "",
+  "metaDescription": "Создание балансировщика",
+  "sectionTitle": "Создание балансировщика",
+  "uuid": "",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

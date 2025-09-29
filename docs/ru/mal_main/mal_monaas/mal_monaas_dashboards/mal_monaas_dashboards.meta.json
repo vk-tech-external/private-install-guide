@@ -1,0 +1,14 @@
+{
+  "title": "Управление дашбордами",
+  "shortDescription": "",
+  "metaDescription": "Управление дашбордами",
+  "sectionTitle": "Управление дашбордами",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

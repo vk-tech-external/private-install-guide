@@ -1,0 +1,14 @@
+{
+  "title": "Переключение мастера",
+  "shortDescription": "",
+  "metaDescription": "Переключение мастера",
+  "sectionTitle": "Переключение мастера",
+  "weight": 14,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

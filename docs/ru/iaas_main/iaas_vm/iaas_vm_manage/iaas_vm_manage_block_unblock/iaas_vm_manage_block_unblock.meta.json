@@ -1,0 +1,16 @@
+{
+  "title": "Блокировка и разблокировка ВМ",
+  "shortDescription": "",
+  "metaDescription": "Блокировка и разблокировка ВМ",
+  "sectionTitle": "Блокировка и разблокировка ВМ",
+  "weight": 7,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

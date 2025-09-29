@@ -1,0 +1,16 @@
+{
+  "title": "Создание диска",
+  "shortDescription": "",
+  "metaDescription": "Создание диска",
+  "sectionTitle": "Создание диска",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

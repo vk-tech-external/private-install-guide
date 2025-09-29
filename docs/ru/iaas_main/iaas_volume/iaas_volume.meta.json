@@ -1,0 +1,16 @@
+{
+  "title": "Диски",
+  "shortDescription": "",
+  "metaDescription": "Диски",
+  "sectionTitle": "Диски",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

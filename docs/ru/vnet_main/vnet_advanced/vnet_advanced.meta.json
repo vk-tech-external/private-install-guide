@@ -1,0 +1,16 @@
+{
+  "title": "Маршрутизаторы",
+  "shortDescription": "",
+  "metaDescription": "Маршрутизаторы",
+  "sectionTitle": "Маршрутизаторы",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "cer",
+      "go",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

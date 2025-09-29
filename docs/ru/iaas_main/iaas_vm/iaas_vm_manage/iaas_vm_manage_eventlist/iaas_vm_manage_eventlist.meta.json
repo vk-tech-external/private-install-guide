@@ -1,0 +1,14 @@
+{
+  "title": "Журнал событий инстанса",
+  "shortDescription": "",
+  "metaDescription": "Журнал событий инстанса",
+  "sectionTitle": "Журнал событий инстанса",
+  "weight": 11,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Замена root-диска",
+  "shortDescription": "",
+  "metaDescription": "Замена root-диска",
+  "sectionTitle": "Замена root-диска",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

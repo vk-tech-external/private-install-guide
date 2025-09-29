@@ -1,0 +1,16 @@
+{
+  "title": "Смена типа диска",
+  "shortDescription": "",
+  "metaDescription": "Смена типа диска",
+  "sectionTitle": "Смена типа диска",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

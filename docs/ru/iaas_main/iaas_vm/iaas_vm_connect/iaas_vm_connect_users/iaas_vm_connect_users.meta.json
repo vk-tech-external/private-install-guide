@@ -1,0 +1,14 @@
+{
+  "title": "Имена пользователей ОС на ВМ",
+  "shortDescription": "",
+  "metaDescription": "Имена пользователей ОС на ВМ",
+  "sectionTitle": "Имена пользователей ОС на ВМ",
+  "weight": 1,
+  "uuid": "",
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

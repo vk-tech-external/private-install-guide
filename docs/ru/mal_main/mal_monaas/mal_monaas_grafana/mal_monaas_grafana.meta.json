@@ -1,0 +1,14 @@
+{
+  "title": "Сервис Grafana",
+  "shortDescription": "",
+  "metaDescription": "Сервис Grafana",
+  "sectionTitle": "Сервис Grafana",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

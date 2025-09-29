@@ -1,0 +1,16 @@
+{
+  "title": "Управление группами правил",
+  "shortDescription": "",
+  "metaDescription": "Управление группами правил",
+  "sectionTitle": "Управление группами правил",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

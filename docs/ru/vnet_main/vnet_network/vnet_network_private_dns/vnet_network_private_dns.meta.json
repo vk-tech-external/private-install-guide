@@ -1,0 +1,16 @@
+{
+  "title": "Приватный DNS",
+  "shortDescription": "",
+  "metaDescription": "Приватный DNS",
+  "sectionTitle": "Приватный DNS",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

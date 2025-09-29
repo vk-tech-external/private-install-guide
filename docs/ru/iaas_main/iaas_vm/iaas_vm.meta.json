@@ -1,0 +1,16 @@
+{
+  "title": "Виртуальные машины",
+  "shortDescription": "",
+  "metaDescription": "Виртуальные машины",
+  "sectionTitle": "Виртуальные машины",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

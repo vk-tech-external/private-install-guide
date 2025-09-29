@@ -1,0 +1,14 @@
+{
+  "title": "Управление триггерами",
+  "shortDescription": "",
+  "metaDescription": "Управление триггерами",
+  "sectionTitle": "Управление триггерами",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

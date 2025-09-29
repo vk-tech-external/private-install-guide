@@ -1,0 +1,16 @@
+{
+  "title": "Изменение размера диска",
+  "shortDescription": "",
+  "metaDescription": "Изменение размера диска",
+  "sectionTitle": "Изменение размера диска",
+  "weight": 4,
+  "uuid": "",
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Управление ключевой парой",
+  "shortDescription": "",
+  "metaDescription": "Управление ключевой парой",
+  "sectionTitle": "Управление ключевой парой",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Алертинг",
+  "shortDescription": "",
+  "metaDescription": "Алертинг",
+  "sectionTitle": "Алертинг",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

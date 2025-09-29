@@ -1,0 +1,14 @@
+{
+  "title": "Обновление версии кластера",
+  "shortDescription": "",
+  "metaDescription": "Обновление версии кластера",
+  "sectionTitle": "Обновление версии кластера",
+  "weight": 11,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

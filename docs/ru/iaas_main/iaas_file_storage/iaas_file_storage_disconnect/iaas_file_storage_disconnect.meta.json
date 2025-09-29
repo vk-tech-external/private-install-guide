@@ -1,0 +1,14 @@
+{
+  "title": "Отсоединение файлового хранилища от ВМ на базе Linux",
+  "shortDescription": "",
+  "metaDescription": "Отсоединение файлового хранилища от ВМ на базе Linux",
+  "sectionTitle": "Отсоединение файлового хранилища от ВМ на базе Linux",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

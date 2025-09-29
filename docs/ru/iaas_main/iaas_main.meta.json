@@ -1,0 +1,16 @@
+{
+  "title": "Облачные вычисления",
+  "shortDescription": "",
+  "metaDescription": "Облачные вычисления",
+  "sectionTitle": "Облачные вычисления",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

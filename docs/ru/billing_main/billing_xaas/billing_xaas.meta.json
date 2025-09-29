@@ -1,0 +1,14 @@
+{
+  "title": "Биллинг сервисов в Marketplace",
+  "shortDescription": "",
+  "metaDescription": "Биллинг сервисов в Marketplace",
+  "sectionTitle": "Биллинг сервисов в Marketplace",
+  "uuid": "",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Работа с конфигурациями развертывания (Deployment)",
+  "shortDescription": "",
+  "metaDescription": "Работа с конфигурациями развертывания (Deployment)",
+  "sectionTitle": "Работа с конфигурациями развертывания (Deployment)",
+  "weight": 13,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

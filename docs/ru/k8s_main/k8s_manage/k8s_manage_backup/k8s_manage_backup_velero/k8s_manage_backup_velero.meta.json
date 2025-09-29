@@ -1,0 +1,14 @@
+{
+  "title": "Установка Velero",
+  "shortDescription": "",
+  "metaDescription": "Установка Velero",
+  "sectionTitle": "Установка Velero",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

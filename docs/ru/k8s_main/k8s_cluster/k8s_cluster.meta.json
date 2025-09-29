@@ -1,0 +1,14 @@
+{
+  "title": "Кластер Kubernetes",
+  "shortDescription": "",
+  "metaDescription": "Кластер Kubernetes",
+  "sectionTitle": "Кластер Kubernetes",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

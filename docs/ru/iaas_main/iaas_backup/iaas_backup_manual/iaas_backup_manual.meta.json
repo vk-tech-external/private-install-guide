@@ -1,0 +1,16 @@
+{
+  "title": "Ручное резервное копирование",
+  "shortDescription": "",
+  "metaDescription": "Ручное резервное копирование",
+  "sectionTitle": "Ручное резервное копирование",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

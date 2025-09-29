@@ -1,0 +1,16 @@
+{
+  "title": "Баланс и отчетность",
+  "shortDescription": "",
+  "metaDescription": "Баланс и отчетность",
+  "sectionTitle": "Баланс и отчетность",
+  "uuid": "",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  }
+}

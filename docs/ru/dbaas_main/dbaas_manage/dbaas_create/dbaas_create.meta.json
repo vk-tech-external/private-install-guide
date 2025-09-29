@@ -1,0 +1,14 @@
+{
+  "title": "Создание инстанса БД",
+  "shortDescription": "",
+  "metaDescription": "Создание инстанса БД",
+  "sectionTitle": "Создание инстанса БД",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

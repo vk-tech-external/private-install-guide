@@ -1,0 +1,16 @@
+{
+  "title": "Внешняя сеть",
+  "shortDescription": "",
+  "metaDescription": "Внешняя сеть",
+  "sectionTitle": "Внешняя сеть",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Получение логов БД",
+  "shortDescription": "",
+  "metaDescription": "Получение логов БД",
+  "sectionTitle": "Получение логов БД",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

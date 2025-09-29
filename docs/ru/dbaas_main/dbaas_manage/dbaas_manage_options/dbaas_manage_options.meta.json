@@ -1,0 +1,14 @@
+{
+  "title": "Управление параметрами БД",
+  "shortDescription": "",
+  "metaDescription": "Управление параметрами БД",
+  "sectionTitle": "Управление параметрами БД",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

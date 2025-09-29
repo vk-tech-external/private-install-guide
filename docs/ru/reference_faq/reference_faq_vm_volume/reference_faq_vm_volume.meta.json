@@ -1,0 +1,16 @@
+{
+  "title": "Диски и образы",
+  "shortDescription": "",
+  "metaDescription": "Диски и образы",
+  "sectionTitle": "Диски и образы",
+  "uuid": "",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  }
+}

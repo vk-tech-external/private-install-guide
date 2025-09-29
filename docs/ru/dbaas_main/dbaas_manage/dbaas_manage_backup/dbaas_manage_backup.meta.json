@@ -1,0 +1,14 @@
+{
+  "title": "Создание резервной копии",
+  "shortDescription": "",
+  "metaDescription": "Создание резервной копии",
+  "sectionTitle": "Создание резервной копии",
+  "weight": 9,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

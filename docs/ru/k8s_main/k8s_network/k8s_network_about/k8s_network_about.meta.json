@@ -1,0 +1,14 @@
+{
+  "title": "Сетевая модель Kubernetes",
+  "shortDescription": "",
+  "metaDescription": "Сетевая модель Kubernetes",
+  "sectionTitle": "Сетевая модель Kubernetes",
+  "weight": 1,
+  "build": {
+    "for": [
+      "box",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}

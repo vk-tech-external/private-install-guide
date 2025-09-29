@@ -1,0 +1,16 @@
+{
+  "title": "Изменение типа ВМ",
+  "shortDescription": "",
+  "metaDescription": "Изменение типа ВМ",
+  "sectionTitle": "Изменение типа ВМ",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer",
+      "pg"
+    ]
+  },
+  "uuid": ""
+}
