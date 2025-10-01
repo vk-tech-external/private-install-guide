@@ -1,0 +1,15 @@
+{
+  "title": "Подготовка параметров для инсталляции",
+  "shortDescription": "",
+  "metaDescription": "Подготовка параметров для инсталляции",
+  "sectionTitle": "Подготовка параметров для инсталляции",
+  "uuid": "472fafe9-e387-4ed7-bca0-63cd4292fbc8",
+  "weight": 4,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cert"
+    ]
+  }
+}

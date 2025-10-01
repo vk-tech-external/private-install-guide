@@ -1,0 +1,15 @@
+{
+  "title": "Термины и сокращения",
+  "shortDescription": "",
+  "metaDescription": "Термины и сокращения",
+  "sectionTitle": "Термины и сокращения",
+  "uuid": "858c2fce-3ed0-4349-979c-51e9bb509fbb",
+  "weight": 9,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cert"
+    ]
+  }
+}
