@@ -1,0 +1,15 @@
+{
+  "title": "Подготовка инсталлятора",
+  "shortDescription": "",
+  "metaDescription": "Подготовка инсталлятора",
+  "sectionTitle": "Подготовка инсталлятора",
+  "uuid": "3cf59ccd-4f79-4588-95b9-6c9971890e8e",
+  "weight": 3,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer"
+    ]
+  }
+}
