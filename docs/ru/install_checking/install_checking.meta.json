@@ -1,0 +1,15 @@
+{
+  "title": "Проверка установки",
+  "shortDescription": "",
+  "metaDescription": "Проверка установки",
+  "sectionTitle": "Проверка установки",
+  "uuid": "",
+  "weight": 6,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer"
+    ]
+  }
+}

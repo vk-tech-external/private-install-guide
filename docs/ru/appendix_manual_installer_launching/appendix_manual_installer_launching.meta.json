@@ -1,0 +1,15 @@
+{
+  "title": "Ручной запуск инсталлятора",
+  "shortDescription": "",
+  "metaDescription": "Ручной запуск инсталлятора",
+  "sectionTitle": "Ручной запуск инсталлятора",
+  "uuid": "",
+  "weight": 7,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer"
+    ]
+  }
+}

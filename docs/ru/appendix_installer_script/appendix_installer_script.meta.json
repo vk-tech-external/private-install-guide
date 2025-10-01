@@ -1,0 +1,15 @@
+{
+  "title": "Описание скрипта установки",
+  "shortDescription": "",
+  "metaDescription": "Описание скрипта установки",
+  "sectionTitle": "Описание скрипта установки",
+  "uuid": "",
+  "weight": 8,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer"
+    ]
+  }
+}

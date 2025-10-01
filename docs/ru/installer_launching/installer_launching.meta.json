@@ -1,0 +1,15 @@
+{
+  "title": "Запуск инсталлятора",
+  "shortDescription": "",
+  "metaDescription": "",
+  "sectionTitle": "Запуск инсталлятора",
+  "uuid": "",
+  "weight": 5,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Подготовка окружения",
+  "shortDescription": "",
+  "metaDescription": "",
+  "sectionTitle": "Подготовка окружения",
+  "uuid": "",
+  "weight": 2,
+  "build": {
+    "for": [
+      "box",
+      "go",
+      "cer"
+    ]
+  }
+}
